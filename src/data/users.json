@@ -1,0 +1,132 @@
+[
+  {
+    "id": "u1",
+    "name": "Asha Patel",
+    "role": "Small Shop Owner",
+    "phone": "+91-99999-00001",
+    "sms": [
+      { "date": "2025-08-02", "text": "Payment received: INR 4500 from PAYTM" },
+      { "date": "2025-08-10", "text": "Electricity bill paid: INR 1200" },
+      { "date": "2025-09-05", "text": "Payment received: INR 2000 from UPI" },
+      { "date": "2025-09-15", "text": "Rent paid: INR 5000" },
+      { "date": "2025-10-03", "text": "Payment received: INR 6000 from BANK_TRANSFER" },
+      { "date": "2025-10-12", "text": "Mobile recharge: INR 400" }
+    ]
+  },
+  {
+    "id": "u2",
+    "name": "Ravi Kumar",
+    "role": "Freelancer",
+    "phone": "+91-99999-00002",
+    "sms": [
+      { "date": "2025-08-18", "text": "Payment received: INR 15000 from CLIENT_X" },
+      { "date": "2025-09-02", "text": "Payment received: INR 12000 from CLIENT_A" },
+      { "date": "2025-09-20", "text": "Utility bill paid: INR 800" },
+      { "date": "2025-09-25", "text": "ATM withdrawal: INR 7000" },
+      { "date": "2025-10-05", "text": "Payment received: INR 8000 from CLIENT_Y" }
+    ]
+  },
+  {
+    "id": "u3",
+    "name": "Meena Devi",
+    "role": "Daily Wage Worker",
+    "phone": "+91-99999-00003",
+    "sms": [
+      { "date": "2025-08-03", "text": "Cash deposit: INR 2000" },
+      { "date": "2025-08-08", "text": "Bill paid: INR 300" },
+      { "date": "2025-09-18", "text": "ATM withdrawal: INR 1500" },
+      { "date": "2025-09-22", "text": "Payment sent: INR 400" },
+      { "date": "2025-10-10", "text": "Bill paid: INR 700" }
+    ]
+  },
+  {
+    "id": "u4",
+    "name": "Neeraj Singh",
+    "role": "Taxi Driver",
+    "phone": "+91-99999-00004",
+    "sms": [
+      { "date": "2025-08-07", "text": "Payment received: INR 800 from UPI" },
+      { "date": "2025-08-12", "text": "Fuel purchase: INR 1200" },
+      { "date": "2025-09-04", "text": "Payment received: INR 1500 from UPI" },
+      { "date": "2025-09-18", "text": "Maintenance bill: INR 2500" },
+      { "date": "2025-10-06", "text": "Payment received: INR 2200 from CASH" }
+    ]
+  },
+  {
+    "id": "u5",
+    "name": "Sonal Mehta",
+    "role": "Boutique Owner",
+    "phone": "+91-99999-00005",
+    "sms": [
+      { "date": "2025-08-03", "text": "Payment received: INR 10000 from CARD" },
+      { "date": "2025-08-15", "text": "Electricity bill paid: INR 2000" },
+      { "date": "2025-09-10", "text": "Payment received: INR 12000 from UPI" },
+      { "date": "2025-09-18", "text": "Rent paid: INR 8000" },
+      { "date": "2025-10-02", "text": "Payment received: INR 9000 from ONLINE ORDER" }
+    ]
+  },
+  {
+    "id": "u6",
+    "name": "Imran Khan",
+    "role": "Food Delivery Partner",
+    "phone": "+91-99999-00006",
+    "sms": [
+      { "date": "2025-08-04", "text": "Payment received: INR 600 from SWIGGY" },
+      { "date": "2025-08-05", "text": "Fuel expense: INR 500" },
+      { "date": "2025-09-07", "text": "Payment received: INR 750 from ZOMATO" },
+      { "date": "2025-09-10", "text": "Mobile recharge: INR 300" },
+      { "date": "2025-10-15", "text": "Payment received: INR 1200 from SWIGGY" }
+    ]
+  },
+  {
+    "id": "u7",
+    "name": "Priya Sharma",
+    "role": "School Teacher",
+    "phone": "+91-99999-00007",
+    "sms": [
+      { "date": "2025-08-01", "text": "Salary credited: INR 35000" },
+      { "date": "2025-08-06", "text": "Insurance premium paid: INR 5000" },
+      { "date": "2025-09-05", "text": "Grocery payment: INR 4000" },
+      { "date": "2025-09-12", "text": "Tuition fee received: INR 2000" },
+      { "date": "2025-10-03", "text": "Salary credited: INR 35000" }
+    ]
+  },
+  {
+    "id": "u8",
+    "name": "Arjun Rao",
+    "role": "Mobile Repair Shop",
+    "phone": "+91-99999-00008",
+    "sms": [
+      { "date": "2025-08-09", "text": "Payment received: INR 5000 from CUSTOMER" },
+      { "date": "2025-08-12", "text": "Rent paid: INR 3000" },
+      { "date": "2025-09-01", "text": "Payment received: INR 4500 from CUSTOMER" },
+      { "date": "2025-09-16", "text": "Electricity bill paid: INR 1200" },
+      { "date": "2025-10-07", "text": "Payment received: INR 6000 from CUSTOMER" }
+    ]
+  },
+  {
+    "id": "u9",
+    "name": "Kavita Joshi",
+    "role": "Homemaker (Part-time Tiffin Service)",
+    "phone": "+91-99999-00009",
+    "sms": [
+      { "date": "2025-08-02", "text": "Payment received: INR 3000 from OFFICE STAFF" },
+      { "date": "2025-09-08", "text": "Payment received: INR 2500 from SCHOOL TEACHER" },
+      { "date": "2025-09-15", "text": "Groceries bought: INR 1800" },
+      { "date": "2025-10-12", "text": "Payment received: INR 4000 from NEIGHBORHOOD" }
+    ]
+  },
+  {
+    "id": "u10",
+    "name": "Vikram Desai",
+    "role": "Electronics Trader",
+    "phone": "+91-99999-00010",
+    "sms": [
+      { "date": "2025-08-20", "text": "Payment received: INR 25000 from CLIENT_A" },
+      { "date": "2025-09-02", "text": "Inventory purchase: INR 15000" },
+      { "date": "2025-09-14", "text": "Payment received: INR 18000 from CLIENT_B" },
+      { "date": "2025-10-05", "text": "Warehouse rent paid: INR 8000" },
+      { "date": "2025-10-18", "text": "Payment received: INR 22000 from CLIENT_C" }
+    ]
+  }
+]
